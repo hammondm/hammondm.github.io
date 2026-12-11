@@ -114,7 +114,7 @@ sss = FST.re(
 
 #everything
 phrase = FST.re(
-	"($stem ('':[aeiou])? ($gen|$atabl|$inall|" +
+	"($stem ('':[aeiu])? ($gen|$atabl|$inall|" +
 	"$iness|$atess|$com|$frml|$priv|$atall|" +
 	"$inabl|$trans|$term|$nom|$prt)) @ " +
 	"$sss",
