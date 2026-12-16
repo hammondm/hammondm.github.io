@@ -47,7 +47,7 @@ secondary = FST.re(
 
 #patterns to search for
 pat = FST.re(
-	".*"
+	"s"
 )
 
 #put it all together
